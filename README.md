@@ -25,11 +25,6 @@ The application was developed as part of my portfolio to demonstrate front-end d
 
 ---
 
-## 🌍 Live Demo
-[View Live Project](https://Naledi842.github.io/task-manager-web-app/)
-
----
-
 ## 💻 How To Run Locally
 1. Clone the repository:
    ```bash
